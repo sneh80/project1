@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W3.CSS Template</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#" class="logo"><i class="fa fa-home"></i> Logo</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#price">Price</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="dropdown">
+                <span class="dropbtn">Dropdown <i class="fa fa-caret-down"></i></span>
+                <div class="dropdown-content">
+                    <a href="#">Link 1</a>
+                    <a href="#">Link 2</a>
+                    <a href="#">Link 3</a>
+                </div>
+            </li>
+        </ul>
+        <div class="search-btn"><i class="fa fa-search"></i></div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-container">
+            <a href="#work" class="hero-btn">LEARN W3.CSS</a>
+        </div>
+    </header>
+
+    <section id="team">
+        <h2 class="section-title">OUR TEAM</h2>
+        <p class="section-subtitle">Meet the team - our office rats:</p>
+        <div class="grid-4">
+            <div class="card">
+                <img src="https://www.w3schools.com/w3images/avatar.jpg" alt="Johnny Walker">
+                <div class="card-container">
+                    <h3 class="card-name">Johnny Walker</h3>
+                    <p class="card-role">Web Designer</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://www.w3schools.com/w3images/avatar.jpg" alt="Rebecca Flex">
+                <div class="card-container">
+                    <h3 class="card-name">Rebecca Flex</h3>
+                    <p class="card-role">Support</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://www.w3schools.com/w3images/avatar.jpg" alt="Jan Ringo">
+                <div class="card-container">
+                    <h3 class="card-name">Jan Ringo</h3>
+                    <p class="card-role">Boss man</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://www.w3schools.com/w3images/avatar.jpg" alt="Kai Ringo">
+                <div class="card-container">
+                    <h3 class="card-name">Kai Ringo</h3>
+                    <p class="card-role">Fixer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section id="work">
+        <h2 class="section-title">Our Work</h2>
+        <p class="work-intro">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+        <div class="grid-3">
+            <div class="work-card">
+                <img src="https://www.w3schools.com/w3images/snow.jpg" alt="Snow">
+                <div class="work-info">
+                    <h3>Customer 1</h3>
+                    <h4>Trade</h4>
+                    <p>Blablabla<br>Blablabla<br>Blablabla<br>Blablabla</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="https://www.w3schools.com/w3images/lights.jpg" alt="Lights">
+                <div class="work-info">
+                    <h3>Customer 2</h3>
+                    <h4>Trade</h4>
+                    <p>Blablabla<br>Blablabla<br>Blablabla<br>Blablabla</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="https://www.w3schools.com/w3images/mountains.jpg" alt="Mountains">
+                <div class="work-info">
+                    <h3>Customer 3</h3>
+                    <h4>Trade</h4>
+                    <p>Blablabla<br>Blablabla<br>Blablabla<br>Blablabla</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="price" class="full-width-section">
+        <div class="container-inner">
+            <h2 class="section-title">PRICING</h2>
+            <p class="section-subtitle">Choose a pricing plan that fits your needs.</p>
+            <div class="pricing-grid">
+                <ul class="price-table">
+                    <li class="price-header">Basic</li>
+                    <li><b>10GB</b> Storage</li>
+                    <li><b>10</b> Emails</li>
+                    <li><b>10</b> Domains</li>
+                    <li><b>Endless</b> Support</li>
+                    <li class="price-amount"><h2>$ 10</h2><span>per month</span></li>
+                    <li class="price-footer"><button class="signup-btn"><i class="fa fa-check"></i> Sign Up</button></li>
+                </ul>
+                <ul class="price-table">
+                    <li class="price-header pro">Pro</li>
+                    <li><b>25GB</b> Storage</li>
+                    <li><b>25</b> Emails</li>
+                    <li><b>25</b> Domains</li>
+                    <li><b>Endless</b> Support</li>
+                    <li class="price-amount"><h2>$ 25</h2><span>per month</span></li>
+                    <li class="price-footer"><button class="signup-btn"><i class="fa fa-check"></i> Sign Up</button></li>
+                </ul>
+                <ul class="price-table">
+                    <li class="price-header">Premium</li>
+                    <li><b>50GB</b> Storage</li>
+                    <li><b>50</b> Emails</li>
+                    <li><b>50</b> Domains</li>
+                    <li><b>Endless</b> Support</li>
+                    <li class="price-amount"><h2>$ 50</h2><span>per month</span></li>
+                    <li class="price-footer"><button class="signup-btn"><i class="fa fa-check"></i> Sign Up</button></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Address</h3>
+                <p>Swing by for a cup of coffee, or whatever.</p>
+                <p><i class="fa fa-map-marker-alt"></i> Chicago, US</p>
+                <p><i class="fa fa-phone"></i> +00 1515151515</p>
+                <p><i class="fa fa-envelope"></i> test@test.com</p>
+            </div>
+            <form class="contact-form">
+                <div class="input-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="input-group">
+                    <label>Message</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-check">
+                    <input type="checkbox" id="like" checked>
+                    <label for="like">I Like it!</label>
+                </div>
+                <button type="submit" class="submit-btn">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="map-container"></div>
+
+    <footer>
+        <a href="#" class="scroll-top"><i class="fa fa-arrow-up"></i></a>
+        <h2 style="font-weight: 400; margin-bottom: 24px; font-size: 24px;">Follow Us</h2>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-google"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+    </footer>
+
+</body>
+</html>
